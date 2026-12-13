@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+    
+
+    <html>
+
+        <head>
+
+        </head>
+
+        <body>
+
+            <div>
+                
+                <button id="select-mug" type="button">Mug</button>
+                <button id="select-coffee-machine" type="button">Coffee Machine</button>
+                <button id="select-milk" type="button">Milk</button>
+                <button id="select-sugar" type="button">Sugar</button>
+                <button id="select-vanilla" type="button">Vanilla syrup</button>
+                <button id="select-chocolate" type="button">Chocolate syrup</button>
+                <button id="submit-order" type="button">Done</button>
+
+
+            </div>
+
+            <div id="order-submission" hidden>
+                <h1> Submit Order </h1>
+                <p> Are you sure you want to submit your order?</p>
+                <a href="cafe.html">
+                    <button id ="yes-submit">Yes</button>
+                </a>
+                <button id="no-submit">No</button>
+
+            </div>
+
+
+
+            <script src="{{ url_for('static' , filename='makeorder.js') }}"></script>
+            <script>
+                const confirm = document.getElementById("order-submission");
+                const yes = document.getElementById("yes-submit");
+                const no = document.getElementById("no-submit");
+
+                no.addEventListener("click", function(e){
+                    confirm.hidden = true
+
+                });
+                yes.addEventListener("click", function(e){
+
+                    orderjson = JSON.stringify(completedorder)
+
+
+
+                });
+
+
+
+            </script>
+        </body>
+
+
+    </html>
+
+
+
+
+
+
+

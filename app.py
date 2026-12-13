@@ -18,17 +18,6 @@ app = Flask(__name__)
 
     #pass
 
-@app.route('/')
-def play():
-    return render_template('index.html')
-
-@app.route('/cafe.html')
-def cafe():
-    return render_template('cafe.html')
-
-@app.route('/kitchen.html')
-def kitchen():
-    return render_template('kitchen.html')
 
 
     

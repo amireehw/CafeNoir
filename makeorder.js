@@ -10,12 +10,13 @@ const selectchocolate = document.getElementById("select-chocolate");
 
 function OrderPreparation(){
 
+    let submitted = false;
     let completedorder = [];
 
     submitorderbutton.addEventListener("click", function(e) {
-        console.log("The function has ended.");
         confirm.hidden = false;
-        return completedorder
+        submitted = true;
+        return completedorder, submitted
     });
     selectmug.addEventListener("click", function(e) {
         completedorder.push("mug")
@@ -44,10 +45,42 @@ function OrderPreparation(){
     
 };
 
-console.log(OrderPreparation())
+
+function CheckCorrectness(){
+
+    if (submitted == false){
+
+        let order_details_div = document.createElement("div");
+        order_details_div.className = "order-details-div";
+
+        let order_details_text = document.createElement("p");
+        order_details_text.className = "order-details-text"
+        order_details_text.textContent = `Your customer is, ${ordercombo[0]} and they want ${ordercombo[1]}`;
+
+
+    }
+    else if (submitted == true){
+
+        console.log(completedorder);
+        console.log(ordercombo[1]);
+
+        if (completedorder == recipes.get(ordercombo[1])){
+
+            console.log("recipe is correct!");
+
+        }
+        else{
+            console.log("recipe is incorrect.")
+
+        }
+        //After submission, check if recipe matches the list from created order. If not, order is wrong. 
+
+
+    }
 
 
 
+}
 
 
 

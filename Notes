@@ -1,0 +1,11 @@
+
+
+States:
+- Taking order
+- Preparing order
+- Serving order
+- Waiting for next customer 
+
+
+
+

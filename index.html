@@ -3,7 +3,7 @@
 
     <html>
         <head>
-
+            <link rel="stylesheet" href="style.css" />
             <title>Cafe Noir</title>
 
             <h> Cafe Noir </h>
@@ -14,14 +14,66 @@
 
 
         <body>
+
+            <! Play Screen
+
             <div >
-                <a href = "cafe.html">
-                    <button>Play</button>
-                </a>
+                <button onclick="StartGame()">Play</button>
                 <button>Settings</button>
                 <button>Help</button>
             </div>
+
+            <! Cafe section
+
+            <div>
+
+                <! Customer walks in. 
+                <! Player receives order. 
+
+                <p id=customer-order>The customer wants...</p>
+
+                <button id="start-order" onclick="PrepareOrder()">Start Order</button>
+
+
+
+            </div>
+
             
+            
+            <! Kitchen Section
+
+            <div>
+                
+                <button id="select-mug" type="button">Mug</button>
+                <button id="select-coffee-machine" type="button">Coffee Machine</button>
+                <button id="select-milk" type="button">Milk</button>
+                <button id="select-sugar" type="button">Sugar</button>
+                <button id="select-vanilla" type="button">Vanilla syrup</button>
+                <button id="select-chocolate" type="button">Chocolate syrup</button>
+                <button id="submit-order" type="button">Done</button>
+
+
+            </div>
+
+            <div id="order-submission" hidden>
+                <h1> Submit Order </h1>
+                <p> Are you sure you want to submit your order?</p>
+                <button id ="yes-submit" onclick="SubmitOrder()">Yes</button>
+                <button id="no-submit">No</button>
+
+            </div>
+
+
+
+
+
+        
+            <script src="script.js"> </script>
+            <script>
+
+
+
+            </script>
 
 
         </body>

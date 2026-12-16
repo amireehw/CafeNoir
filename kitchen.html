@@ -6,6 +6,8 @@
 
         <head>
 
+            <link rel="stylesheet" href="style.css" />
+
         </head>
 
         <body>
@@ -35,8 +37,9 @@
 
 
 
-            <script src="makeorder.js"></script>
+            <script type="module" src="makeorder.js"></script>
             <script>
+
                 const confirm = document.getElementById("order-submission");
                 const yes = document.getElementById("yes-submit");
                 const no = document.getElementById("no-submit");
@@ -47,10 +50,9 @@
                 });
                 yes.addEventListener("click", function(e){
 
-                    orderjson = JSON.stringify(completedorder)
+                    sessionStorage.setItem('submitted_order', completedorder);
 
-
-
+                    console.log(sessionStorage.getItem('submitted_order'));
                 });
 
 
